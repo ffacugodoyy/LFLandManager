@@ -1,0 +1,27 @@
+name: LFLandManager
+version: 1.0.0
+main: com.lowfire.lflandmanager.LFLandManager
+api-version: '26.1'
+author: LowFire
+description: Gestion de terrenos con titulos de propiedad fisicos para LuckyLand
+
+commands:
+  landmanager:
+    description: Comando administrativo LowFireSynt para LFLandManager
+    usage: /landmanager <modulo> ...
+    aliases: [lm]
+    permission: lflandmanager.admin
+  land:
+    description: Comando de jugador para gestionar terrenos propios
+    usage: /land [subcomando]
+
+permissions:
+  lflandmanager.admin:
+    description: Acceso total a /landmanager
+    default: op
+  lflandmanager.adminflags:
+    description: Permite modificar adminflags
+    default: op
+  lflandmanager.admininfo:
+    description: Permite usar /land admininfo
+    default: op
