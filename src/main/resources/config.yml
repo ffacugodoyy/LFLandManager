@@ -1,0 +1,9 @@
+rules:
+  CanLandGo: true
+  AlarmsEnabled: true
+  MaxTrustedPerLand: 10
+  MaxAddedPerLand: 15
+  AutoDefineMinY: 0
+  AutoDefineMaxY: 100
+  HologramViewDistance: 20.0
+  AlarmCooldownSeconds: 45
